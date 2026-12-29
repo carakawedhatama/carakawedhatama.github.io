@@ -2,7 +2,7 @@
 
 Personal portfolio website showcasing my work as a Software Engineer and Engineering Manager with 9+ years of experience.
 
-🌐 **Live Site**: [wedha.site](https://wedha.site)
+🌐 **Live Site**: [wedha.tech](https://wedha.tech)
 
 ## Overview
 
